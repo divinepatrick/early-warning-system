@@ -1,1 +1,6 @@
+__pycache__/
+*.pyc
 .venv/
+.ipynb_checkpoints/
+# Never commit real student records:
+data/private/
